@@ -23,7 +23,7 @@ export default function Nav() {
             alt="Logo"
             className="size-27 rounded-lg mt-12 object-cover"
             />
-          <span className="font-semibold text-xl md:text-3xl">PAI</span>
+          <span className="font-semibold text-xl md:text-3xl">PROSPERUM AGRI INDO</span>
         </Link>
 
         <nav className="hidden md:flex items-center gap-6">

@@ -6,8 +6,12 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl px-4 py-10 grid gap-8 md:grid-cols-3">
         <div>
           <div className="flex items-center gap-2">
-            <div className="size-7 rounded-md bg-green-700" />
-            <span className="font-semibold">GreenSupply</span>
+            <img
+            src="/src/assets/logo.png"
+            alt="Logo"
+            className="size-10 rounded-lg object-cover"
+            />
+            <span className="font-semibold">Prosperum Agri Indo</span>
           </div>
           <p className="mt-3 text-gray-700">
             Sustainably grown herbs and vegetables, delivered fresh to
@@ -30,7 +34,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="text-center text-sm text-gray-500 pb-6">
-        © {new Date().getFullYear()} GreenSupply
+        © {new Date().getFullYear()} ProsperumAgriIndo
       </div>
     </footer>
   );
