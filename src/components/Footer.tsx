@@ -29,8 +29,8 @@ export default function Footer() {
         </div>
         <div>
           <h4 className="font-semibold mb-3">Contact</h4>
-          <p className="text-gray-700">123 Farm Lane, California</p>
-          <p className="text-gray-700">hello@greensupply.co · (555) 123-4567</p>
+          <p className="text-gray-700">Bogor, West Java</p>
+          <p className="text-gray-700">zachchandra@gmail.com</p>
         </div>
       </div>
       <div className="text-center text-sm text-gray-500 pb-6">

@@ -11,7 +11,7 @@ export default function Contact() {
           {/* Replace action with your Formspree/endpoint */}
           <form
             className="mt-6 space-y-4"
-            action="https://formspree.io/f/your-form-id"
+            action=""
             method="POST"
           >
             <div>
@@ -60,19 +60,25 @@ export default function Contact() {
           </form>
 
           <p className="mt-3 text-sm text-gray-500">
-            Prefer email? hello@greensupply.co
+            Prefer email? zachchandra@gmail.com
           </p>
         </div>
 
         <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
           <h3 className="text-lg font-semibold">Logistics</h3>
           <ul className="mt-3 space-y-2 text-gray-700">
-            <li>Service area: LA, OC, SD</li>
+            <li>Service area: Jabodetabek Area</li>
             <li>Deliveries: Mon–Sat</li>
             <li>Cold chain: 34–38°F</li>
             <li>Order cutoff: 6pm for next-day</li>
           </ul>
-          <div className="mt-6 aspect-4/3 rounded-2xl bg-gray-200" />
+          <div className="mt-6 aspect-[4/3] rounded-2xl overflow-hidden">
+            <img
+              src="/src/assets/jabodetabek.png"
+              alt="Service area map covering Jakarta, Bogor, Depok, Tangerang, and Bekasi"
+              className="h-full w-full object-cover"
+            />
+          </div>
         </div>
       </div>
     </section>
