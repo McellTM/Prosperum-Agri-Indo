@@ -1,3 +1,5 @@
+import about_us from "../assets/about_us.jpg";
+
 export default function About() {
   return (
     <section className="py-14 md:py-20">
@@ -22,7 +24,7 @@ export default function About() {
           </ul>
         </div>
         <img
-            src="/src/assets/about_us.JPG"
+            src={about_us}
             alt="picture of farm and worker"
             className="w-full h-full rounded-lg mt-12 object-cover"
             />

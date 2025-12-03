@@ -1,26 +1,32 @@
+import zachImg from "../assets/zach.jpg";
+import sunghiImg from "../assets/sunghi.jpeg";
+import asepImg from "../assets/asep.jpeg";
+import adeImg from "../assets/ade.jpeg";
+
+
 const team = [
   {
     name: "Zacharias Chandra",
     role: "Farm Operations Manager",
-    img: "src/assets/zach.jpg",
+    img: zachImg,
     bio: "Oversees monthly farm planning and operations, from seed sourcing to training, SOP development, and day-to-day coordination across all crop areas.",
   },
   {
     name: "Sun Hie",
     role: "Operations & Administration Coordinator",
-    img: "src/assets/sunghi.jpeg",
+    img: sunghiImg,
     bio: "Coordinates daily and weekly farm activities, manages equipment needs, assists in staff training and briefings, maintains operational and financial records, and ensures compliance with procurement and legal requirements.",
   },
   {
     name: "Asep Saepudin",
     role: "Field Supervisor (Monthly Employee)",
-    img: "src/assets/asep.jpeg",
+    img: asepImg,
     bio: "Manages plant care, harvesting, and logistics while supervising daily workers and communicating field conditions and operational needs to management.",
   },
   {
     name: "Ade Kurnia",
     role: "Field Worker (Daily Employee)",
-    img: "src/assets/ade.jpeg",
+    img: adeImg,
     bio: "Supports plant maintenance and harvesting activities under the guidance of the Field Supervisor, ensuring consistent quality and care in daily operations.",
   },
 ];

@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import logo from "../assets/logo.png";
 
 export default function Footer() {
   return (
@@ -7,7 +8,7 @@ export default function Footer() {
         <div>
           <div className="flex items-center gap-2">
             <img
-            src="/src/assets/logo.png"
+            src={logo}
             alt="Logo"
             className="size-10 rounded-lg object-cover"
             />

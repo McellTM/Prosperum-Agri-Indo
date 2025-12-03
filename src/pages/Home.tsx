@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 import TeamSection from "../components/Team";
 import heroVideo from "../assets/paiweb_vid_1.mp4";
+import heroImg from "../assets/hero.jpg";
+
 
 function Feature({ title, text }: { title: string; text: string }) {
   return (
@@ -15,8 +17,10 @@ export default function Home() {
   return (
     <>
       <section
-        className="bg-[url('/src/assets/hero.JPG')] bg-cover bg-center bg-no-repeat"
-        >
+  className="bg-cover bg-center bg-no-repeat"
+  style={{ backgroundImage: `url(${heroImg})` }}
+>
+
         <div className="mx-auto max-w-6xl px-4 pt-15 pb-85
          grid gap-10 md:grid-cols-2 items-start justify-start rounded-3xl">
             <div>

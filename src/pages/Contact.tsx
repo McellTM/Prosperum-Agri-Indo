@@ -1,3 +1,5 @@
+import jabodetabek from "../assets/jabodetabek.png"
+
 export default function Contact() {
   return (
     <section className="py-14 md:py-20">
@@ -74,7 +76,7 @@ export default function Contact() {
           </ul>
           <div className="mt-6 aspect-[4/3] rounded-2xl overflow-hidden">
             <img
-              src="/src/assets/jabodetabek.png"
+              src={jabodetabek}
               alt="Service area map covering Jakarta, Bogor, Depok, Tangerang, and Bekasi"
               className="h-full w-full object-cover"
             />

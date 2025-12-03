@@ -1,5 +1,6 @@
 import { Link, NavLink } from "react-router-dom";
 import { useState } from "react";
+import logo from "../assets/logo.png";
 
 const links = [
   { to: "/sustainable-farming", label: "Sustainable Farming" },
@@ -19,7 +20,7 @@ export default function Nav() {
       <div className="mx-auto max-w-6xl px-4 h-20 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2">
           <img
-            src="/src/assets/logo.png"
+            src={logo}
             alt="Logo"
             className="size-27 rounded-lg mt-12 object-cover"
             />

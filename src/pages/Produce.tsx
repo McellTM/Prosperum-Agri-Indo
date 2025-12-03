@@ -1,3 +1,10 @@
+import chaOmImg from "../assets/produce/cha_om.jpg";
+import kangkungImg from "../assets/produce/kangkung_thailand.jpg";
+import sweetBasilImg from "../assets/produce/sweet_basil.jpg";
+import holyBasilImg from "../assets/produce/holy_basil.jpg";
+import culantroImg from "../assets/produce/culantro.jpg";
+import cowslipImg from "../assets/produce/cowslip_creeper.jpg";
+  
 type Product = {
   name: string;
   desc: string;
@@ -37,7 +44,7 @@ export default function Produce() {
       desc:
         "Senegalia pennata — tender shoots with a nutty, herbaceous aroma. Common in Thai omelets and curries.",
       badge: "Perennial",
-      img: "src/assets/produce/cha_om.JPG",
+      img: chaOmImg,
       imgAlt: "Cha-om young shoots bundled for cooking",
     },
     {
@@ -45,7 +52,7 @@ export default function Produce() {
       desc:
         "Ipomoea aquatica — crisp, water-grown green used in Thai and Indonesian stir-fries like Pad Pak Boong.",
       badge: "High Demand",
-      img: "src/assets/produce/kangkung_thailand.JPG",
+      img: kangkungImg,
       imgAlt: "Fresh morning glory stems and leaves",
     },
     {
@@ -53,31 +60,32 @@ export default function Produce() {
       desc:
         "Ocimum basilicum — sweet, slightly peppery basil with anise notes. Grown in full sun for rich aroma.",
       badge: "In Season",
-      img: "src/assets/produce/sweet_basil.JPG",
+      img: sweetBasilImg,
       imgAlt: "Thai sweet basil bunches with glossy leaves",
     },
     {
       name: "Thai Holy Basil",
       desc:
         "Ocimum tenuiflorum — spicy, clove-like herb essential for Pad Kaphrao and other Thai dishes.",
-      img: "src/assets/produce/holy_basil.JPG",
+      img: holyBasilImg,
       imgAlt: "Thai holy basil with purple-tinged stems",
     },
     {
       name: "Culantro (Mexican Coriander)",
       desc:
         "Eryngium foetidum — long, serrated leaves with strong coriander flavor; thrives in shaded, moist soil.",
-      img: "src/assets/produce/culantro.JPG",
+      img: culantroImg,
       imgAlt: "Culantro rosette with long serrated leaves",
     },
     {
       name: "Cowslip Creeper (Tonkin Jasmine)",
       desc:
         "Telosma cordata — edible yellow blossoms with citrus fragrance, used in Thai salads and omelets.",
-      img: "src/assets/produce/cowslip_creeper.JPG",
+      img: cowslipImg,
       imgAlt: "Cowslip creeper yellow star-shaped flowers",
     },
   ];
+
 
   return (
     <section className="py-14 md:py-20">
