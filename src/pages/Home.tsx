@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import TeamSection from "../components/Team";
+import heroVideo from "../assets/paiweb_vid_1.mp4";
 
 function Feature({ title, text }: { title: string; text: string }) {
   return (
@@ -66,7 +67,7 @@ export default function Home() {
             muted
             loop
           >
-            <source src="src/assets/paiweb_vid_1.mp4" type="video/mp4" />
+            <source src={heroVideo} type="video/mp4" />
             Your browser does not support the video tag.
           </video>
         </div>
