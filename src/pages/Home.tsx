@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import TeamSection from "../components/Team";
 import heroVideo from "../assets/paiweb_vid_1.mp4";
-import heroImg from "../assets/hero.jpg";
+import heroImg from "../assets/heroimg.jpg";
 
 
 function Feature({ title, text }: { title: string; text: string }) {
@@ -12,6 +12,7 @@ function Feature({ title, text }: { title: string; text: string }) {
     </div>
   );
 }
+
 
 export default function Home() {
   return (
