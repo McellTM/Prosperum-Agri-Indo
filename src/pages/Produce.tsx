@@ -1,9 +1,9 @@
-import chaOmImg from "../assets/produce/cha_om.jpg";
-import kangkungImg from "../assets/produce/kangkung_thailand.jpg";
-import sweetBasilImg from "../assets/produce/sweet_basil.jpg";
-import holyBasilImg from "../assets/produce/holy_basil.jpg";
-import culantroImg from "../assets/produce/culantro.jpg";
-import cowslipImg from "../assets/produce/cowslip_creeper.jpg";
+import chaOmImg from "../assets/produce/chaom.jpg";
+import kangkungImg from "../assets/produce/kangkungthailand.jpg";
+import sweetBasilImg from "../assets/produce/sweetbasil.jpg";
+import holyBasilImg from "../assets/produce/holybasil.jpg";
+import culantroImg from "../assets/produce/culantropic.jpg";
+import cowslipImg from "../assets/produce/cowslipcreeper.jpg";
   
 type Product = {
   name: string;

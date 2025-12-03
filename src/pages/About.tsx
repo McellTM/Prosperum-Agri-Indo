@@ -1,4 +1,4 @@
-import about_us from "../assets/about_us.jpg";
+import about_us from "../assets/aboutus.jpg";
 
 export default function About() {
   return (
